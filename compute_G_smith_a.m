@@ -12,5 +12,5 @@ tan_ni = tan(theta_i);
 
 two_mat = zeros(size(m,1),1);
 two_mat(:) = 2;
-G = (two_mat./(1 + sqrt(1 + (m.^2) .* (tan_ni.^2)))) .* (two_mat./(1 + sqrt(1 + (m.^2) .* (tan_nv.^2)))); % Geoemtric factor
+G = (two_mat./(1 + sqrt(1 + (m.^2) .* (tan_ni.^2)))) .* (two_mat./(1 + sqrt(1 + (m.^2) .* (tan_nv.^2)))); % Geometric factor
 end
