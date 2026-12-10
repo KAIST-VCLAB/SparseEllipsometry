@@ -61,7 +61,7 @@ void compute_D_GGX_a(in float m,in float cos_theta_h,in float tan_theta_h,out fl
 void compute_G_smith_a(in float m, in float tan_theta_i, in float tan_theta_o, out float G){
     G = (2/(1 + sqrt(1 + (m*m) * (tan_theta_i*tan_theta_i)))) *
         (2/(1 + sqrt(1 + (m*m) * (tan_theta_o*tan_theta_o))));
-    // Geoemtric factor
+    // Geometric factor
 }
 
 void coordinate_conversion_matrix(in float alpha, in float beta, out mat4 matrix)
