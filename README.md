@@ -32,7 +32,7 @@ Our reconstruction algorithm runs in MATLAB R2020a (tested) with the following t
 * Optimization Toolbox
 * Statistics and Machine Learning Toolbox
 ### Viewer
-Our movel viewer runs in Python 3.8 (tested) with the following libraries:
+Our model viewer runs in Python 3.8 (tested) with the following libraries:
 * pyopengl 3.1.1a1
 * glfw 2.1.0
 * numpy 1.20.2
@@ -64,9 +64,9 @@ We provide a demo reconstruction code that you can run the reconstruction algori
   2. Check the visibility for each view and each vertex
   3. Poisson surface reconstruction
 
-For the sake of reconstruction demonstration, we demonstrate the last step of iterations optimizating  geometry and pBRDF reconstruction with specular/single scattering augmentation.
+For the sake of reconstruction demonstration, we demonstrate the last step of iterations optimizing geometry and pBRDF reconstruction with specular/single scattering augmentation.
 In our original code implementation, our geometry reconstruction algorithm leverages Poisson surface reconstruction with the depth level of 9, resulting in ~500k vertices per object, which requires too strong computing power. 
-And thus, in this demo code, we provide a precomputed intermidiate dataset with Poisson surface reconstruction with a reduced depth level of 8 for the sake of speed. 
+And thus, in this demo code, we provide a precomputed intermediate dataset with Poisson surface reconstruction with a reduced depth level of 8 for the sake of speed. 
 
 
 ## Model viewer
@@ -74,20 +74,20 @@ You inspect the reconstruction result in this python viewer.
 Viewer is located in the ```/python/``` directory.
 The default path of our viewer is ```/owl/```, so you can execute ```main_viewer.py``` directly if you unzip data file in the main directory of code.
 
-Our viewer can render the reconstruction result from a novel view. The following instruction provides you how to chage view direction, position, and light conditions.
+Our viewer can render the reconstruction result from a novel view. The following instruction provides you how to change view direction, position, and light conditions.
 * Drag: rotation of the object
 * ```Ctrl``` + drag: displacement of the object
 * ```Shift``` + drag: rotation of the light position
 * Scroll: scaling of the image
 * ```Shift``` + scroll: intensity scaling of the image
 
-You can also render Mueller matrix components with the keyboard numberpad input. The position of each numberpad key matches with the Mueller matrix component directly as follows:
+You can also render Mueller matrix components with the keyboard number pad input. The position of each number pad key matches with the Mueller matrix component directly as follows:
 ```
 |7 8 9|   |M_00 M_01 M_02|
 |4 5 6| = |M_10 M_11 M_12|
 |1 2 3|   |M_20 M_21 M_22|
 ```
-The 0 key in the numberpad resets the viewer to the original capture setting again.   
+The 0 key in the number pad resets the viewer to the original capture setting again.   
 You can also switch your view to a normal map and a rendering image. Key 1 is for the rendering image, and key 2 is for the normal image.
 
 
